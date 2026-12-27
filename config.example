@@ -1,0 +1,15 @@
+# Copy to /etc/router-rgb/config and restrict permissions to 600.
+# This file is sourced by /bin/sh. Quote values safely.
+MQTT_HOST='broker.example.com'
+MQTT_PORT=1883
+MQTT_USERNAME='router_rgb'
+MQTT_PASSWORD='replace-with-a-unique-password'
+MQTT_BASE='openwrt/router/rgb'
+UNIQUE_ID='openwrt_router_rgb'
+RGB_LED='/sys/class/leds/rgb:status'
+# Select rgb or grb to match the actual physical channel wiring.
+CHANNEL_ORDER='grb'
+STATE_FILE='/etc/router-rgb/state.json'
+# For TLS, set the broker TLS port and a trusted CA file, e.g.
+# MQTT_PORT=8883
+# MQTT_CAFILE='/etc/ssl/certs/ca-certificates.crt'
